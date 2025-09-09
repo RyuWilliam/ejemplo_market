@@ -34,8 +34,14 @@ dependencies {
     //Docker compose
 	developmentOnly 'org.springframework.boot:spring-boot-docker-compose'
 
+    //Documentation OpenAPi
+    implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:2.8.12'
+
+
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+
 }
 
 tasks.named('test') {
